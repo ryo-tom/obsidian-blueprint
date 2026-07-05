@@ -1,0 +1,283 @@
+/* =========================================================
+   Preview: Light Theme in Dark Mode
+   ========================================================= */
+
+.theme-dark .markdown-reading-view,
+.theme-dark .markdown-preview-view,
+.theme-dark .markdown-rendered {
+  /* Fonts */
+  --font-text:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Hiragino Sans",
+    "Hiragino Kaku Gothic ProN",
+    "Yu Gothic",
+    "YuGothic",
+    sans-serif;
+
+  --font-monospace:
+    "SF Mono",
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    monospace;
+
+  /* Background */
+  --background-primary: #ffffff;
+  --background-primary-alt: #f6f6f6;
+  --background-secondary: #f6f6f6;
+  --background-secondary-alt: #eeeeee;
+
+  --background-modifier-border: #dddddd;
+  --background-modifier-border-hover: #c8c8c8;
+  --background-modifier-border-focus: #b8b8b8;
+  --background-modifier-hover: rgba(0, 0, 0, 0.05);
+  --background-modifier-active-hover: rgba(0, 0, 0, 0.08);
+
+  /* Text */
+  --text-normal: #1f1f1f;
+  --text-muted: #6f6f6f;
+  --text-faint: #999999;
+  --text-on-accent: #ffffff;
+  --text-accent: #006edb;
+  --text-accent-hover: #005bb5;
+
+  /* Links */
+  --link-color: #006edb;
+  --link-color-hover: #005bb5;
+  --link-external-color: #006edb;
+  --link-external-color-hover: #005bb5;
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+
+  /* Headings */
+  --h1-color: var(--text-normal);
+  --h2-color: var(--text-normal);
+  --h3-color: var(--text-normal);
+  --h4-color: var(--text-normal);
+  --h5-color: var(--text-normal);
+  --h6-color: var(--text-muted);
+
+  /* Code syntax */
+  --code-normal: #d6deeb;
+  --code-comment: #7f8c98;
+  --code-function: #82aaff;
+  --code-important: #ff7b72;
+  --code-keyword: #c792ea;
+  --code-operator: #89ddff;
+  --code-property: #addb67;
+  --code-punctuation: #d6deeb;
+  --code-string: #ecc48d;
+  --code-tag: #f78c6c;
+  --code-value: #f78c6c;
+
+  /* Blockquotes */
+  --blockquote-background-color: transparent;
+  --blockquote-border-color: #d0d7de;
+  --blockquote-color: var(--text-muted);
+
+  /* Tables */
+  --table-header-background: #f6f8fa;
+  --table-header-background-hover: #eef2f6;
+  --table-row-background-hover: #f6f8fa;
+  --table-border-color: #d0d7de;
+  --table-text-color: var(--text-normal);
+
+  /* Tags */
+  --tag-background: rgba(0, 110, 219, 0.1);
+  --tag-background-hover: rgba(0, 110, 219, 0.16);
+  --tag-color: #005bb5;
+  --tag-color-hover: #004f9f;
+
+  /* Highlights */
+  --text-highlight-bg: rgba(255, 208, 0, 0.35);
+  --text-highlight-bg-active: rgba(255, 208, 0, 0.5);
+
+  /* Checkboxes */
+  --checkbox-border-color: #b8b8b8;
+  --checkbox-border-color-hover: #8a8a8a;
+  --checkbox-marker-color: #ffffff;
+
+  /* Callouts */
+  --callout-blend-mode: normal;
+  --highlight-mix-blend-mode: normal;
+
+  --callout-default: 8, 109, 221;
+  --callout-info: 8, 109, 221;
+  --callout-todo: 8, 109, 221;
+  --callout-tip: 0, 191, 188;
+  --callout-important: 0, 191, 188;
+  --callout-summary: 0, 191, 188;
+  --callout-success: 8, 185, 78;
+  --callout-question: 236, 117, 0;
+  --callout-warning: 236, 117, 0;
+  --callout-error: 233, 49, 71;
+  --callout-fail: 233, 49, 71;
+  --callout-bug: 233, 49, 71;
+  --callout-example: 120, 82, 238;
+  --callout-quote: 158, 158, 158;
+
+  background-color: var(--background-primary);
+  color: var(--text-normal);
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   Preview: Layout
+   ========================================================= */
+
+.theme-dark .markdown-preview-view .markdown-preview-sizer,
+.theme-dark .markdown-rendered {
+  padding-inline: 24px;
+}
+
+
+/* =========================================================
+   Preview: Typography
+   ========================================================= */
+
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-preview-view h3,
+.theme-dark .markdown-preview-view h4,
+.theme-dark .markdown-preview-view h5,
+.theme-dark .markdown-preview-view h6,
+.theme-dark .markdown-rendered h1,
+.theme-dark .markdown-rendered h2,
+.theme-dark .markdown-rendered h3,
+.theme-dark .markdown-rendered h4,
+.theme-dark .markdown-rendered h5,
+.theme-dark .markdown-rendered h6 {
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   Preview: Tables
+   ========================================================= */
+
+.theme-dark .markdown-preview-view table,
+.theme-dark .markdown-rendered table {
+  border-collapse: collapse;
+  border-color: var(--table-border-color);
+  color: var(--table-text-color);
+}
+
+.theme-dark .markdown-preview-view th,
+.theme-dark .markdown-preview-view td,
+.theme-dark .markdown-rendered th,
+.theme-dark .markdown-rendered td {
+  border: 1px solid var(--table-border-color);
+  color: var(--text-normal);
+  padding: 8px;
+}
+
+.theme-dark .markdown-preview-view th,
+.theme-dark .markdown-rendered th {
+  background-color: var(--table-header-background);
+  font-weight: 600;
+}
+
+.theme-dark .markdown-preview-view td,
+.theme-dark .markdown-rendered td {
+  background-color: var(--background-primary);
+}
+
+
+/* =========================================================
+   Preview: Code
+   ========================================================= */
+
+.theme-dark .markdown-preview-view pre,
+.theme-dark .markdown-rendered pre {
+  background-color: #1f2430;
+  color: #d6deeb;
+  border: 1px solid #303746;
+  border-radius: 8px;
+}
+
+.theme-dark .markdown-preview-view pre code,
+.theme-dark .markdown-rendered pre code {
+  background-color: transparent;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+  line-height: 1.6;
+}
+
+.theme-dark .markdown-preview-view :not(pre) > code,
+.theme-dark .markdown-rendered :not(pre) > code {
+  background-color: #f1f3f5;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0.12em 0.35em;
+  font-family: var(--font-monospace);
+  font-size: 0.88em;
+}
+
+
+/* =========================================================
+   Preview: Callouts
+   ========================================================= */
+
+.theme-dark .markdown-preview-view .callout,
+.theme-dark .markdown-rendered .callout {
+  mix-blend-mode: normal;
+  background-color: rgba(var(--callout-color), 0.1);
+  color: var(--text-normal);
+}
+
+.theme-dark .markdown-preview-view .callout-title,
+.theme-dark .markdown-rendered .callout-title {
+  color: rgb(var(--callout-color));
+  font-weight: 600;
+}
+
+.theme-dark .markdown-preview-view .callout-icon,
+.theme-dark .markdown-rendered .callout-icon {
+  color: rgb(var(--callout-color));
+}
+
+.theme-dark .markdown-preview-view .callout-content,
+.theme-dark .markdown-rendered .callout-content {
+  color: var(--text-normal);
+}
+
+
+/* =========================================================
+   Preview: Code Block Copy Button
+   ========================================================= */
+.markdown-preview-view .copy-code-button,
+.markdown-rendered .copy-code-button {
+  cursor: pointer;
+  color: #e5e7eb;
+  background: transparent;
+  transition:
+    background 120ms ease,
+    color 120ms ease;
+}
+
+.markdown-preview-view .copy-code-button:hover,
+.markdown-rendered .copy-code-button:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.markdown-preview-view .copy-code-button svg,
+.markdown-rendered .copy-code-button svg {
+  stroke: currentColor;
+}
+
+/* Horizontal rule */
+.markdown-preview-view hr {
+  height: 1px;
+  border: 0;
+  background: #E5E7EB;
+}

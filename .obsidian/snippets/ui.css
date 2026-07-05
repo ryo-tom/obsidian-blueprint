@@ -1,0 +1,46 @@
+/* Editor header / file path: left align */
+.view-header-title-container {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.view-header-title {
+  text-align: left;
+}
+
+
+/* =========================================================
+   UI: File Explorer
+   ========================================================= */
+
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   UI: Outline
+   ========================================================= */
+
+.workspace-leaf-content[data-type="outline"] .tree-item-self {
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   UI: Suggestions
+   ========================================================= */
+
+.suggestion-item.is-selected {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: var(--text-normal);
+}
+
+.suggestion-item.is-selected .suggestion-title,
+.suggestion-item.is-selected .suggestion-note {
+  color: var(--text-normal);
+}
+
+
+

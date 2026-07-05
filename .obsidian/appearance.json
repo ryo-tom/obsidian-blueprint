@@ -1,0 +1,17 @@
+{
+  "theme": "obsidian",
+  "showViewHeader": true,
+  "showRibbon": false,
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "translucency": false,
+  "cssTheme": "",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "styles",
+    "editor",
+    "reading",
+    "ui"
+  ],
+  "baseFontSize": 14
+}

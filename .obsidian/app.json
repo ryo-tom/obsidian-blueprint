@@ -1,0 +1,21 @@
+{
+  "showInlineTitle": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "0-inbox",
+  "attachmentFolderPath": "_assets",
+  "openBehavior": "file:home",
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "userIgnoreFilters": [
+    "_assets/",
+    "4-archives/"
+  ],
+  "showLineNumber": true,
+  "propertiesInDocument": "visible",
+  "spellcheck": true,
+  "tabSize": 2,
+  "readableLineLength": false,
+  "livePreview": false,
+  "autoPairMarkdown": false
+}

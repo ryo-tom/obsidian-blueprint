@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Obsidian: device-specific / volatile UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian: cache / temporary files
+.obsidian/cache/
+.obsidian/.trash/
+
+# Obsidian: plugin settings that may contain secrets or device-specific values
+.obsidian/plugins/*/data.json
+
+# Optional: ignore generated plugin build artifacts if you later develop plugins from TypeScript
+.obsidian/plugins/*/node_modules/
+.obsidian/plugins/*/dist/

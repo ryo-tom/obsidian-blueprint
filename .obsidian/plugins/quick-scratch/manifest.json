@@ -1,0 +1,9 @@
+{
+  "id": "quick-scratch",
+  "name": "Quick Scratch",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Open the scratch note quickly from the command palette or hotkey.",
+  "author": "Me",
+  "isDesktopOnly": false
+}
