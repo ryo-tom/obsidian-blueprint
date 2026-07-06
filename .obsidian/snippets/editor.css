@@ -1,23 +1,26 @@
 /* =========================================================
    Base
    ========================================================= */
-
 .markdown-source-view.mod-cm6 {
-  --editor-bg: #121314;
-  --editor-text: #BBBEBF;
-  --editor-blue: #79C0FF;
-  --editor-orange: #FFA657;
-  --editor-font: "Source Han Code JP", monospace;
+  --editor-text: #202020;
+  --editor-link: #0A3069;
+  --editor-blue: #0550AE;
+  --editor-orange: #953800;
+  --editor-font: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
   --editor-code-font: "Source Han Code JP", "SF Mono", Menlo, Monaco, Consolas, monospace;
-
-  background-color: var(--editor-bg);
 }
 
+/* =========================================================
+   Layout
+   ========================================================= */
+.markdown-source-view.mod-cm6 .cm-scroller {
+  padding-top: 16px !important;
+  padding-left: 16px !important;
+}
 
 /* =========================================================
    Typography
    ========================================================= */
-
 .markdown-source-view.mod-cm6 .cm-editor,
 .markdown-source-view.mod-cm6 .cm-content,
 .markdown-source-view.mod-cm6 .cm-line {
@@ -34,13 +37,12 @@
    ========================================================= */
 
 /* Headings */
-
 .markdown-source-view.mod-cm6 .HyperMD-header,
 .markdown-source-view.mod-cm6 .cm-header {
   color: var(--editor-blue);
   font-size: var(--font-text-size) !important;
   line-height: var(--line-height-normal) !important;
-  font-weight: 600;
+  font-weight: bold;
 }
 
 .markdown-source-view.mod-cm6 .cm-formatting-header {
@@ -50,36 +52,39 @@
   font-weight: 400;
 }
 
-/* Links */
-
+/* Link text and brackets */
 .markdown-source-view.mod-cm6 .cm-link,
-.markdown-source-view.mod-cm6 .cm-url,
 .markdown-source-view.mod-cm6 .cm-formatting-link,
-.markdown-source-view.mod-cm6 .cm-formatting-link-string {
-  color: var(--editor-text);
+.markdown-source-view.mod-cm6 .cm-link:hover,
+.markdown-source-view.mod-cm6 .cm-formatting-link:hover {
+  color: var(--editor-link) !important;
+}
+
+/* URL and parentheses */
+.markdown-source-view.mod-cm6 .cm-url,
+.markdown-source-view.mod-cm6 .cm-formatting-link-string,
+.markdown-source-view.mod-cm6 .cm-url:hover,
+.markdown-source-view.mod-cm6 .cm-formatting-link-string:hover {
+  color: var(--editor-text) !important;
 }
 
 /* Lists */
-
 .markdown-source-view.mod-cm6 .cm-formatting-list {
   color: var(--editor-orange) !important;
 }
 
 /* Inline code */
-
 .markdown-source-view.mod-cm6 .cm-inline-code,
 .markdown-source-view.mod-cm6 .cm-formatting-code {
   color: var(--editor-blue) !important;
   font-family: var(--editor-code-font) !important;
 }
 
-/* =========================================================
-   Gutter
-   ========================================================= */
-
-.markdown-source-view.mod-cm6 .cm-lineNumbers .cm-gutterElement {
-  color: var(--editor-gutter-text);
-  font-family: var(--editor-font);
-  font-size: var(--font-text-size);
-  line-height: var(--editor-line-height);
+/* Code blocks */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .cm-hmd-codeblock {
+  font-family: var(--editor-code-font) !important;
 }
+
+

@@ -1,7 +1,5 @@
 # Markdown Preview Sample
 
-# Heading 1
-
 ## Heading 2
 
 ### Heading 3
@@ -17,6 +15,8 @@
 これは通常の段落です。Markdownでは、空行を入れることで段落を分けます。
 
 これは別の段落です。文章が長くなっても、通常は自動的に折り返されます。
+
+---
 
 改行を明示したい場合は、行末にスペースを2つ入れます。  
 この行は前の行から改行されています。
@@ -221,7 +221,6 @@ export function Button() {
   return <button type="button">Click</button>;
 }
 ```
-
 
 
 進捗:

@@ -15,3 +15,5 @@
 # Optional: ignore generated plugin build artifacts if you later develop plugins from TypeScript
 .obsidian/plugins/*/node_modules/
 .obsidian/plugins/*/dist/
+
+.obsidian/themes/
