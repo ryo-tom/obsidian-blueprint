@@ -9,7 +9,8 @@
   "useMarkdownLinks": true,
   "userIgnoreFilters": [
     "_assets/",
-    "4-archives/"
+    "4-archives/",
+    "daily/"
   ],
   "showLineNumber": true,
   "propertiesInDocument": "visible",
@@ -17,5 +18,5 @@
   "tabSize": 2,
   "readableLineLength": false,
   "livePreview": false,
-  "autoPairMarkdown": false
+  "autoPairMarkdown": true
 }

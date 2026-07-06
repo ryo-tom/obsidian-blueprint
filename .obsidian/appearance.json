@@ -1,5 +1,5 @@
 {
-  "theme": "obsidian",
+  "theme": "moonstone",
   "showViewHeader": true,
   "showRibbon": false,
   "interfaceFontFamily": "",
@@ -13,5 +13,5 @@
     "reading",
     "ui"
   ],
-  "baseFontSize": 14
+  "baseFontSize": 16
 }

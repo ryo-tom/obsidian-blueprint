@@ -1,7 +1,17 @@
-/* Editor header / file path: left align */
+/* =========================================================
+   View Header
+   ========================================================= */
+
 .view-header-title-container {
   justify-content: flex-start;
   text-align: left;
+}
+
+.view-header-title,
+.view-header-title-parent,
+.view-header-breadcrumb,
+.view-header-breadcrumb-separator {
+  font-size: 14px
 }
 
 .view-header-title {
@@ -10,7 +20,7 @@
 
 
 /* =========================================================
-   UI: File Explorer
+   File Explorer
    ========================================================= */
 
 .nav-file-title:hover,
@@ -20,16 +30,16 @@
 
 
 /* =========================================================
-   UI: Outline
+   Outline
    ========================================================= */
 
-.workspace-leaf-content[data-type="outline"] .tree-item-self {
+.workspace-leaf-content[data-type="outline"] .tree-item-self:hover {
   cursor: pointer;
 }
 
 
 /* =========================================================
-   UI: Suggestions
+   Suggestions
    ========================================================= */
 
 .suggestion-item.is-selected {
@@ -41,6 +51,3 @@
 .suggestion-item.is-selected .suggestion-note {
   color: var(--text-normal);
 }
-
-
-
