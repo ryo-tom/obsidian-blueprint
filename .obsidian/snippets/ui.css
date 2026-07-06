@@ -51,3 +51,33 @@
 .suggestion-item.is-selected .suggestion-note {
   color: var(--text-normal);
 }
+
+
+/* =========================================================
+   File Explorer
+   ========================================================= */
+
+/* folder icons */
+.nav-folder-title[data-path="0-inbox"] .nav-folder-title-content::before {
+  content: "📥 ";
+}
+
+.nav-folder-title[data-path="1-projects"] .nav-folder-title-content::before {
+  content: "🚀 ";
+}
+
+.nav-folder-title[data-path="2-areas"] .nav-folder-title-content::before {
+  content: "🌱 ";
+}
+
+.nav-folder-title[data-path="3-resources"] .nav-folder-title-content::before {
+  content: "📚 ";
+}
+
+.nav-folder-title[data-path="4-archives"] .nav-folder-title-content::before {
+  content: "🗄️ ";
+}
+
+.nav-folder-title[data-path="daily"] .nav-folder-title-content::before {
+  content: "🗓️ ";
+}
