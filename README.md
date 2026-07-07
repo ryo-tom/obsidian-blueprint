@@ -57,7 +57,8 @@ PARAメソッドをベースにするが、厳密な分類よりも「すぐ書�
 - `cmd` `M` — Move current file
 - `cmd` `B` — Toggle left sidebar
 - `cmd` `shift` `B` — Toggle right sidebar
-- `ctrl` `T` — 
 - `opt` `↑` — Move line up
 - `opt` `↓` — Move line down
-
+- `cmd` `shift` `;` — Zoom in
+- `cmd` `-` — Zoom out
+- `cmd` `ctrl` `E` — Toggle Live Preview/Source mode
